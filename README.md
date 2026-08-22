@@ -1,4 +1,4 @@
-# REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image
+# REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image (SIGGRAPH Asia 2026)
 
 <p align="center">
   <a href="https://shirleymaxx.github.io/">Xiaoxuan Ma</a>&emsp;
@@ -25,7 +25,9 @@
 
 ## News
 
-🚩 **2026.06**: Released the code.
+🚩**2026.08**: Accepted to SIGGRAPH Asia 2026.
+
+**2026.06**: Released the code.
 
 **2026.05**: Released the arXiv paper and project page.
 
